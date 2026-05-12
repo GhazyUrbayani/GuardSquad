@@ -1,0 +1,27 @@
+{
+  "wallet": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+  "squad": ["@alice", "@bob", "@charlie"],
+  "approvalThreshold": 2,
+  "policies": {
+    "chainLock": {
+      "allowedChains": ["base", "ethereum", "arbitrum"]
+    },
+    "spendLimit": {
+      "perTxUsd": 100,
+      "dailyUsd": 500
+    },
+    "drawdownBreaker": {
+      "maxDrawdownPct": 15
+    },
+    "expiryWindow": {
+      "startHourUTC": 8,
+      "endHourUTC": 22,
+      "expiryDate": null
+    }
+  },
+  "rebalanceTargets": {
+    "ETH": 0.5,
+    "USDC": 0.3
+  },
+  "watchIntervalMs": 60000
+}
